@@ -1,1 +1,31 @@
-Welcome to the vimpdf wiki!
+**vimpdf** is a keyboard-driven, vim-style PDF viewer for reading papers,
+written in Rust on top of [MuPDF](https://mupdf.com/). Everything works from
+the keyboard; the mouse works too when you want it.
+
+- Continuous scrolling with vim motions and counts (`j`, `<C-d>`, `5J`, `12G`)
+- Sharp rendering at any zoom, fit width / fit page, dark mode
+- Fast search, link hints (`f`) and a jump list to come back from citations
+- Select and copy text with a vim visual mode, or the mouse
+- Highlights and comments, saved into the PDF
+- Redaction (censoring) into a new file
+- File / Edit / View menus that you can drive from the keyboard too
+- Remembers where you were in every paper
+
+## Pages
+
+- [[Installation]] — build it, install the app, use it from Firefox
+- [[Getting started]] — a five-minute tour
+- [[Keys]] — cheat sheet of every key
+- [[Highlights and comments]]
+- [[Redaction]] — censoring a document safely
+- [[PDFs from the browser]] — downloads, temporary copies, your place
+- [[Configuration]] — the config file in practice
+- [[Troubleshooting]]
+
+The reference documentation lives in the repository:
+[README](https://github.com/francesco-curcio/vimpdf#readme),
+[configuration reference](https://github.com/francesco-curcio/vimpdf/blob/main/docs/configuration.md),
+[architecture](https://github.com/francesco-curcio/vimpdf/blob/main/docs/architecture.md).
+
+vimpdf is tested on macOS (Apple Silicon). Linux should work but hasn't been
+tried yet — see [[Installation]].

@@ -1,0 +1,61 @@
+vimpdf reads `~/.config/vimpdf/config.toml` (also on macOS). It doesn't create
+one: `:config` (or Edit → Edit config file) creates it from the documented
+example and opens it in your text editor. After editing, `:source` reloads it
+— no restart needed.
+
+A bad entry never stops vimpdf: it's reported in the status bar and the
+default is kept.
+
+The full list of options is in the
+[configuration reference](https://github.com/francesco-curcio/vimpdf/blob/main/docs/configuration.md).
+Some common changes:
+
+## Look
+
+```toml
+[ui]
+font_family = "JetBrains Mono"   # status bar, command line, help
+font_size = 15
+menubar = false                  # gm still opens the menus
+recolor = true                   # start in dark mode
+
+[colors]
+recolor_dark = "#1e1e2e"         # dark mode background
+recolor_light = "#cdd6f4"        # dark mode text
+```
+
+## Scrolling and zoom
+
+```toml
+[scroll]
+step = 80            # distance of j / k, in screen points
+smooth = false
+
+[zoom]
+step = 1.2           # per + / -
+default_fit = "page" # "width", "page" or "none"
+```
+
+## Keys
+
+Bindings use vim notation. An empty value unbinds a key.
+
+```toml
+[keys.normal]
+"<C-n>" = "next_page"
+"<C-p>" = "prev_page"
+"x" = "scroll_down 3"
+"q" = ""                 # don't quit on q
+
+[keys.visual]
+"Y" = "yank"
+```
+
+Every command name is listed in the
+[reference](https://github.com/francesco-curcio/vimpdf/blob/main/docs/configuration.md#commands);
+`?` and the menus show your bindings.
+
+## Trying things out
+
+`:set` changes an option for the current session, with the same names:
+`:set zoom.step 1.25`, `:set toolbar`, `:set nomenubar`.
