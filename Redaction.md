@@ -4,15 +4,16 @@ black box. vimpdf never redacts the original: it always writes a new file.
 ## 1. Mark what to remove
 
 Marks are red boxes. They're annotations like highlights: listed in `<C-a>`,
-removable with `d`, undoable with `u`.
+removable with `D` or `d`, undoable with `u`.
 
 - **Some text:** select it (`v` + motions, or the mouse) and press `x`.
 - **Every occurrence of a word or name:** search it (`/Name`), then
   `:redact-matches`.
 - **An area** (a figure, an image, a signature): press `X`. A rectangle
   appears in the middle of the screen: `h` `j` `k` `l` move it, `H` `J` `K` `L`
-  resize it (`10L` = ten steps wider), Enter marks it, Esc cancels. You can
-  also drag a rectangle with the mouse.
+  resize it (`10L` = ten steps wider), Enter marks it, Esc cancels. With the
+  mouse, drag a new rectangle or drag the box to move it; double-click marks
+  it. A mark can be moved later with `m` in the annotations panel.
 
 ## 2. Apply
 

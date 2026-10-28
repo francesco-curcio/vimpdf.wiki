@@ -21,6 +21,9 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `v` `V` `gv` | Select text: from the match or screen top, whole lines, from a labelled word |
 | `u` | Undo the last annotation change |
 | `X` | Mark an area for redaction |
+| `C` | Add a sticky note |
+| `T` | Add a text box (text written on the page) |
+| `D` | Delete an annotation (type its label) |
 | `<C-a>` | Annotations panel |
 | `<Tab>` | Table of contents |
 | `<C-r>` | Dark mode (recolor) |
@@ -55,11 +58,11 @@ a key repeats it (`5j`, `3J`, `12G`).
 | Where | Keys |
 | --- | --- |
 | Table of contents (`<Tab>`) | `j` `k`, `g` `G`, `<C-d>` `<C-u>`, Enter jumps, `Esc` closes |
-| Annotations (`<C-a>`) | `j` `k`, Enter jumps, `e` edit comment, `c`*letter* recolour, `d` delete, `u` undo, `Esc` |
+| Annotations (`<C-a>`) | `j` `k`, Enter jumps, `e` edit, `c`*letter* recolour, `m` move, `+` `-` text size, `d` delete, `u` undo, `Esc` |
 | Menus (`gm`) | `h` `l` switch menu, `j` `k` move, Enter / `l` open, `Esc` close, underlined letter runs an entry |
-| Link / word labels (`f`, `gv`) | type the label; `Esc` cancels |
-| Redaction area (`X`) | `h` `j` `k` `l` move, `H` `J` `K` `L` resize, Enter marks, `Esc` cancels |
-| Comment box | Enter saves, Shift+Enter new line, `Esc` cancels |
+| Link / word / delete labels (`f`, `gv`, `D`) | type the label; `Esc` cancels |
+| Placing a box (`X`, `C`, `T`, `m`) | `h` `j` `k` `l` move, `H` `J` `K` `L` resize (text box: `H` `L` width, `+` `-` size), Enter confirms, `Esc` cancels; drag with the mouse, double-click confirms |
+| Comment / note / text box | Enter saves, Shift+Enter new line, `Esc` cancels; Delete button when editing |
 
 ## Command line
 
@@ -71,6 +74,8 @@ a key repeats it (`5j`, `3J`, `12G`).
 
 ## Mouse
 
-Scroll, pinch or `Cmd`+scroll to zoom, click links, drag to select,
-double/triple-click for word/line, `Shift`+click to extend, `Alt`+drag to pan,
-right-click for a menu (copy, highlight, comment, links, annotations).
+Scroll, pinch or `Cmd`+scroll to zoom (`Ctrl`+scroll on Linux), click
+links, drag to select, double/triple-click for word/line, `Shift`+click to
+extend, `Alt`+drag to pan. Click a comment bubble, note or text box to edit
+it; drag a note or text box to move it. Right-click for a menu: delete,
+copy, highlight, comment, add a note or text here, move, colour, links.

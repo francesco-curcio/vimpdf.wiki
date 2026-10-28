@@ -47,22 +47,55 @@ cargo install --path .
 scripts/bundle-macos.sh --install
 ```
 
-## Linux (untested)
+## Linux
 
-vimpdf is written to be portable, but it hasn't been built on Linux yet —
-reports and fixes are welcome. It will most likely need (a best guess):
+Tested on Arch Linux (CachyOS) with KDE Plasma, under Wayland and X11. You
+need a C/C++ compiler, `make` and libclang (MuPDF is compiled from source),
+plus Rust:
 
 ```sh
-# Debian / Ubuntu
-sudo apt install build-essential clang pkg-config libfontconfig-dev \
-    libxkbcommon-dev libwayland-dev libx11-dev libxcursor-dev libxrandr-dev \
-    libxi-dev libgl1-mesa-dev
-# Fedora
-sudo dnf install gcc gcc-c++ clang pkgconf fontconfig-devel libxkbcommon-devel \
-    wayland-devel libX11-devel libXcursor-devel libXrandr-devel libXi-devel \
-    mesa-libGL-devel
+sudo pacman -S base-devel clang                 # Arch
+sudo apt install build-essential libclang-dev   # Debian / Ubuntu
+sudo dnf install gcc gcc-c++ make clang-devel   # Fedora
+curl https://sh.rustup.rs -sSf | sh             # Rust, via rustup
 ```
 
-then `cargo install --path .`. The app bundle and Finder/Firefox integration
-are macOS-only; on Linux open files with `vimpdf file.pdf` (or a `.desktop`
-file).
+Then:
+
+```sh
+git clone https://github.com/francesco-curcio/vimpdf.git
+cd vimpdf
+scripts/install-linux.sh             # ~/.local/bin/vimpdf + a menu entry and icon
+```
+
+The first build compiles MuPDF and takes a few minutes. Everything else
+vimpdf needs at run time (Wayland or X11, OpenGL/Vulkan, fontconfig) is part
+of any desktop install.
+
+- `vimpdf paper.pdf` opens a file from the terminal (`~/.local/bin` must be on
+  your `PATH`).
+- The menu entry declares vimpdf a PDF viewer, so it's in your file manager's
+  **Open With** menu (in Dolphin: right-click a PDF → Open With → vimpdf).
+  If it doesn't show up, run `kbuildsycoca6` (KDE) or log out and in.
+- `scripts/install-linux.sh --default` also makes it the default PDF viewer
+  (or, in Dolphin: right-click a PDF → Properties → File Type Options, and
+  move vimpdf to the top).
+
+### Use it from Firefox
+
+Settings → General → **Applications** → **Portable Document Format (PDF)** →
+choose vimpdf (after `--default`, **Use system default** does it).
+
+### Differences from macOS
+
+- `Ctrl` takes the place of `Cmd`: `Ctrl`+scroll zooms, `Ctrl+C` copies.
+- Trackpad pinch-to-zoom isn't available (use `Ctrl`+scroll or `+` / `-`).
+- Dropping a PDF on the window works under X11, not Wayland: use `:open`.
+- Each file opened from outside starts its own window.
+
+### Updating
+
+```sh
+cd vimpdf && git pull
+scripts/install-linux.sh
+```

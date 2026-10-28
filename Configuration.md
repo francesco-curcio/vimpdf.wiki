@@ -1,4 +1,4 @@
-vimpdf reads `~/.config/vimpdf/config.toml` (also on macOS). It doesn't create
+vimpdf reads `~/.config/vimpdf/config.toml` (on macOS and Linux). It doesn't create
 one: `:config` (or Edit → Edit config file) creates it from the documented
 example and opens it in your text editor. After editing, `:source` reloads it
 — no restart needed.
@@ -14,7 +14,7 @@ Some common changes:
 
 ```toml
 [ui]
-font_family = "JetBrains Mono"   # status bar, command line, help
+font_family = "JetBrains Mono"   # status bar, command line, help ("monospace" = the system's)
 font_size = 15
 menubar = false                  # gm still opens the menus
 recolor = true                   # start in dark mode
@@ -22,6 +22,14 @@ recolor = true                   # start in dark mode
 [colors]
 recolor_dark = "#1e1e2e"         # dark mode background
 recolor_light = "#cdd6f4"        # dark mode text
+```
+
+## Text boxes
+
+```toml
+[text]
+size = 14            # font size of new text boxes (T)
+color = "#1864ab"
 ```
 
 ## Scrolling and zoom

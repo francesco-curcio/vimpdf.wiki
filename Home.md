@@ -6,7 +6,8 @@ the keyboard; the mouse works too when you want it.
 - Sharp rendering at any zoom, fit width / fit page, dark mode
 - Fast search, link hints (`f`) and a jump list to come back from citations
 - Select and copy text with a vim visual mode, or the mouse
-- Highlights and comments, saved into the PDF
+- Highlights, comments, sticky notes and text written on the page, saved
+  into the PDF
 - Redaction (censoring) into a new file
 - File / Edit / View menus that you can drive from the keyboard too
 - Remembers where you were in every paper
@@ -16,7 +17,7 @@ the keyboard; the mouse works too when you want it.
 - [[Installation]] — build it, install the app, use it from Firefox
 - [[Getting started]] — a five-minute tour
 - [[Keys]] — cheat sheet of every key
-- [[Highlights and comments]]
+- [[Highlights and comments]] — also sticky notes, text boxes, deleting
 - [[Redaction]] — censoring a document safely
 - [[PDFs from the browser]] — downloads, temporary copies, your place
 - [[Configuration]] — the config file in practice
@@ -27,5 +28,5 @@ The reference documentation lives in the repository:
 [configuration reference](https://github.com/francesco-curcio/vimpdf/blob/main/docs/configuration.md),
 [architecture](https://github.com/francesco-curcio/vimpdf/blob/main/docs/architecture.md).
 
-vimpdf is tested on macOS (Apple Silicon). Linux should work but hasn't been
-tried yet — see [[Installation]].
+vimpdf runs on macOS (Apple Silicon) and Linux (Wayland and X11, tested on
+Arch Linux with KDE Plasma) — see [[Installation]].

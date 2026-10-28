@@ -26,10 +26,24 @@ vimpdf follows the reading order in the PDF, repaired with some layout
 heuristics. Unusual layouts can still jump; selecting with the mouse lets you
 pick exactly.
 
-## vimpdf doesn't show up in Finder's Open With
+## vimpdf doesn't show up in Open With
 
-Relaunch Finder (option-right-click its Dock icon → Relaunch). For Firefox,
-see [[Installation]].
+- macOS: relaunch Finder (option-right-click its Dock icon → Relaunch).
+- Linux: run `scripts/install-linux.sh` once, then `kbuildsycoca6` (KDE) or
+  log out and in.
+
+For Firefox, see [[Installation]].
+
+## The screen froze (Linux)
+
+Once, on KDE Plasma with an NVIDIA card, the whole screen stopped updating
+while vimpdf was open (the pointer still moved). The cause isn't known yet.
+Before rebooting, try `Ctrl+Alt+F3` and then `Ctrl+Alt+F1` (or `F2`): the
+redraw usually brings the desktop back; from that console, `pkill vimpdf`
+works too. If it happens again, try running vimpdf on the integrated GPU —
+`WGPU_POWER_PREF=low vimpdf paper.pdf` — and please
+[report it](https://github.com/francesco-curcio/vimpdf/issues) with a log
+(below).
 
 ## "Unsaved annotations" when quitting
 
@@ -40,7 +54,7 @@ see [[Installation]].
 Run from a terminal with logging:
 
 ```sh
-RUST_LOG=vimpdf=debug vimpdf paper.pdf
+RUST_LOG=vimpdf=debug vimpdf paper.pdf 2> ~/vimpdf.log
 ```
 
 `vimpdf=trace` logs every command and key. Please include the relevant lines

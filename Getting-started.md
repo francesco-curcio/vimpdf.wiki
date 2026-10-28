@@ -11,7 +11,7 @@ vimpdf paper.pdf
 - `J` / `K` jump to the next / previous page, `gg` / `G` to the start / end.
 - Counts work like in vim: `5j`, `3J`, `12G` (page 12).
 - `+` / `-` zoom, `=` is 100 %, `s` fits the width, `a` fits the page. Pinch
-  or `Cmd`+scroll zoom where the pointer is.
+  or `Cmd`+scroll (`Ctrl`+scroll on Linux) zoom where the pointer is.
 - `<Tab>` opens the table of contents; `j`/`k` and Enter jump.
 
 ## Searching and following references
@@ -35,8 +35,11 @@ vimpdf paper.pdf
 ## Annotating
 
 - With a selection, `ay` highlights it yellow (`ag` green, `ab` blue, …); `c`
-  adds a comment.
-- `:w` saves the highlights into the PDF. See [[Highlights and comments]].
+  adds a comment. A speech bubble next to the line shows there's a comment.
+- `C` adds a sticky note anywhere, `T` writes text on the page: move the box
+  with `h` `j` `k` `l`, Enter, type, Enter. Or right-click → Add note here.
+- `D` deletes: type the label that appears on the annotation.
+- `:w` saves everything into the PDF. See [[Highlights and comments]].
 
 ## Finding your way
 
