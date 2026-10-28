@@ -92,6 +92,8 @@ choose vimpdf (after `--default`, **Use system default** does it).
 - Trackpad pinch-to-zoom isn't available (use `Ctrl`+scroll or `+` / `-`).
 - Dropping a PDF on the window works under X11, not Wayland: use `:open`.
 - Each file opened from outside starts its own window.
+- Frames go to the desktop in mailbox mode where supported (it avoids a
+  desktop freeze seen on KDE with NVIDIA) — see [[Troubleshooting]].
 
 ### Updating
 

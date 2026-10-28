@@ -36,14 +36,24 @@ For Firefox, see [[Installation]].
 
 ## The screen froze (Linux)
 
-Once, on KDE Plasma with an NVIDIA card, the whole screen stopped updating
-while vimpdf was open (the pointer still moved). The cause isn't known yet.
-Before rebooting, try `Ctrl+Alt+F3` and then `Ctrl+Alt+F1` (or `F2`): the
-redraw usually brings the desktop back; from that console, `pkill vimpdf`
-works too. If it happens again, try running vimpdf on the integrated GPU —
-`WGPU_POWER_PREF=low vimpdf paper.pdf` — and please
-[report it](https://github.com/francesco-curcio/vimpdf/issues) with a log
-(below).
+On KDE Plasma with an NVIDIA card, the whole desktop sometimes stopped
+updating a few seconds after vimpdf reloaded a file (e.g. LaTeX recompiling
+it) or when switching windows, and only came back once vimpdf was closed.
+vimpdf now avoids this: on Linux it hands its frames to the desktop in
+*mailbox* mode instead of waiting for vsync, wherever the window supports it
+(Wayland; under X11 the NVIDIA driver doesn't, so vsync stays). Update vimpdf
+if you still have an older version.
+
+If the desktop freezes anyway:
+
+1. Press `Ctrl+Alt+F3` and log in.
+2. Run `pkill -x vimpdf`.
+3. Press `Ctrl+Alt+F1` (or `F2`) to go back — no reboot needed.
+
+Then please [report it](https://github.com/francesco-curcio/vimpdf/issues)
+with the log (below). To try another mode, start vimpdf with
+`VIMPDF_PRESENT_MODE` set to `vsync`, `mailbox`, `immediate` or `novsync`
+(the mode in use is logged as "present mode").
 
 ## "Unsaved annotations" when quitting
 
