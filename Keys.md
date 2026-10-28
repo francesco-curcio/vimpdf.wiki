@@ -30,7 +30,7 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `gm` | Menus |
 | `<C-t>` | Toolbar |
 | `<C-F>` | Fullscreen |
-| `r` | Reload the file |
+| `r` | Reload the file (it also reloads by itself when the file changes) |
 | `:` | Command line |
 | `?` | Help |
 | `Esc` | Cancel / clear |

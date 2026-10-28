@@ -41,6 +41,19 @@ vimpdf paper.pdf
 - `D` deletes: type the label that appears on the annotation.
 - `:w` saves everything into the PDF. See [[Highlights and comments]].
 
+## Writing LaTeX
+
+Keep your PDF open in vimpdf while you write: every time LaTeX recompiles
+it, vimpdf reloads it in place and stays on the same page, at the same
+zoom. It waits until the file has stopped changing (300 ms), so it never
+shows a half-written PDF.
+
+- `r` reloads by hand, also keeping your place.
+- With unsaved annotations vimpdf doesn't reload, it tells you instead:
+  `:w` saves them, `:e!` discards them and reloads.
+- Its own `:w` doesn't trigger a reload.
+- To turn it off: `auto_reload = false` under `[ui]` in the config.
+
 ## Finding your way
 
 - `?` lists every key, including your own bindings.

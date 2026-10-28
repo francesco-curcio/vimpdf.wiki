@@ -11,6 +11,8 @@ the keyboard; the mouse works too when you want it.
 - Redaction (censoring) into a new file
 - File / Edit / View menus that you can drive from the keyboard too
 - Remembers where you were in every paper
+- Reloads by itself when the file changes (e.g. LaTeX recompiles it),
+  keeping your place
 
 ## Pages
 
