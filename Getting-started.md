@@ -60,5 +60,6 @@ shows a half-written PDF.
 - `gm` opens the menus (File / Edit / View) — each entry shows its key, so
   they double as a cheat sheet.
 - `:` is the command line: `:12`, `:open other.pdf`, `:set toolbar`, `:q`.
+  `Tab` completes commands and file paths (`:open ~/Pa` + `Tab`).
 
 Next: the [[Keys]] cheat sheet, or [[Configuration]] to make it yours.

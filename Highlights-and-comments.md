@@ -86,7 +86,7 @@ there's something unsaved.
 - `:w` saves into the PDF. It appends the changes to the file, leaving the
   original bytes untouched.
 - `:saveas ~/Papers/name.pdf` saves a copy and continues there; `:w copy.pdf`
-  saves a copy and stays.
+  saves a copy and stays. `Tab` completes the folder names as you type.
 - `:q` won't quit with unsaved changes; `:wq` saves and quits, `:q!` throws
   them away. Closing the window warns you once.
 

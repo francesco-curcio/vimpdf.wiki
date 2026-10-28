@@ -66,6 +66,12 @@ a key repeats it (`5j`, `3J`, `12G`).
 
 ## Command line
 
+`Tab` completes command names, option names after `:set`, and file paths
+after `:open`, `:e`, `:w`, `:saveas` and `:redact` (folders and PDFs;
+relative to the open document's folder; `~` works). The first `Tab`
+completes as far as the matches agree and lists them; more `Tab`s step
+through them, `Shift+Tab` back. Up / Down browse the history.
+
 `:12` go to page · `:open file` · `:w` save annotations · `:saveas file` ·
 `:w file` save a copy · `:wq` · `:q` · `:q!` · `:e!` discard changes ·
 `:set option value` · `:source` reload config · `:config` edit it ·
