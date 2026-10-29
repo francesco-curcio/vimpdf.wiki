@@ -15,6 +15,21 @@ removable with `D` or `d`, undoable with `u`.
   mouse, drag a new rectangle or drag the box to move it; double-click marks
   it. A mark can be moved later with `m` in the annotations panel.
 
+**A mark on its own removes nothing.** It's a red box on top of the text: if
+you save with `:w`, the text is still in the file, and anyone can copy it or
+delete the box. vimpdf reminds you:
+
+- after marking: *Marked for redaction — nothing is removed until :redact
+  writes the redacted copy*;
+- after every save while marks are left, in red: *Saved, but 2 redaction
+  marks not applied: text still in the file. :redact removes it*;
+- `:wq` refuses to quit while there are unsaved marks, so that warning isn't
+  lost when the window closes. `:redact` first, or `:w` then `:q` to keep
+  just the marks for later.
+
+Saving the marks with `:w` is fine to continue later: only the
+`-redacted.pdf` file from step 2 is safe to share.
+
 ## 2. Apply
 
 `:redact` (or File → Apply redactions) writes `name-redacted.pdf` next to the
