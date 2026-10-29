@@ -9,6 +9,7 @@ the keyboard; the mouse works too when you want it.
 - Highlights, comments, sticky notes and text written on the page, saved
   into the PDF
 - Redaction (censoring) into a new file
+- Tabs (`gt` / `gT`), and a start page with your recent files
 - File / Edit / View menus that you can drive from the keyboard too
 - Remembers where you were in every paper
 - Reloads by itself when the file changes (e.g. LaTeX recompiles it),

@@ -12,7 +12,18 @@ vimpdf paper.pdf
 - Counts work like in vim: `5j`, `3J`, `12G` (page 12).
 - `+` / `-` zoom, `=` is 100 %, `s` fits the width, `a` fits the page. Pinch
   or `Cmd`+scroll (`Ctrl`+scroll on Linux) zoom where the pointer is.
-- `<Tab>` opens the table of contents; `j`/`k` and Enter jump.
+- `<Tab>` opens the table of contents; `j`/`k` and Enter jump. Long
+  titles wrap; `p` keeps it open beside the pages, `<` / `>` resize it.
+
+## Tabs
+
+- Every file opens in a tab: `:open other.pdf`, a double-click in Finder,
+  a browser download, or `vimpdf other.pdf` in a terminal while vimpdf is
+  running all add a tab to the window that's already open.
+- `gt` / `gT` switch (`3gt` = tab 3, or `Cmd+3`; `Alt+3` on Linux), `q`
+  closes the tab, `:qa` quits.
+- Started without a file, vimpdf shows your recent files: `j`/`k` and
+  Enter, or the file's number.
 
 ## Searching and following references
 

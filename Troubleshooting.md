@@ -58,6 +58,13 @@ with the log (below). To try another mode, start vimpdf with
 ## "Unsaved annotations" when quitting
 
 `:w` saves them (or `:saveas` for a temporary copy), `:q!` discards them.
+With several tabs, `:qa` (or closing the window) shows the tab that has
+them; `:qa!` discards them in every tab.
+
+## A file opens in the old window instead of a new one
+
+That's on purpose: one vimpdf runs at a time and new files become tabs.
+`vimpdf --new-window file.pdf` opens a separate window.
 
 ## Logs
 

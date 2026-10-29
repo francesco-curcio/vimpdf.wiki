@@ -34,7 +34,10 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `:` | Command line |
 | `?` | Help |
 | `Esc` | Cancel / clear |
-| `q` | Quit |
+| `q` | Close the tab (the last one quits) |
+| `gt` / `gT` | Next / previous tab; `3gt` = tab 3 |
+| `Cmd+1`…`Cmd+9` (Linux: `Alt+1`…) | Tab 1…9 |
+| `<C-PageDown>` / `<C-PageUp>` | Next / previous tab |
 
 ## Selecting text (visual mode)
 
@@ -57,7 +60,8 @@ a key repeats it (`5j`, `3J`, `12G`).
 
 | Where | Keys |
 | --- | --- |
-| Table of contents (`<Tab>`) | `j` `k`, `g` `G`, `<C-d>` `<C-u>`, Enter jumps, `Esc` closes |
+| Table of contents (`<Tab>`) | `j` `k`, `g` `G`, `<C-d>` `<C-u>`, Enter jumps, `p` keeps it open beside the pages, `<` `>` width, `Esc` closes |
+| Start page (no document, `:tabnew`) | `j` `k` and Enter, or `1`…`9`, open a recent file; `:open`, `?`, `q` as usual |
 | Annotations (`<C-a>`) | `j` `k`, Enter jumps, `e` edit, `c`*letter* recolour, `m` move, `+` `-` text size, `d` delete, `u` undo, `Esc` |
 | Menus (`gm`) | `h` `l` switch menu, `j` `k` move, Enter / `l` open, `Esc` close, underlined letter runs an entry |
 | Link / word / delete labels (`f`, `gv`, `D`) | type the label; `Esc` cancels |
@@ -67,13 +71,15 @@ a key repeats it (`5j`, `3J`, `12G`).
 ## Command line
 
 `Tab` completes command names, option names after `:set`, and file paths
-after `:open`, `:e`, `:w`, `:saveas` and `:redact` (folders and PDFs;
+after `:open`, `:e`, `:tabe`, `:w`, `:saveas` and `:redact` (folders and PDFs;
 relative to the open document's folder; `~` works). The first `Tab`
 completes as far as the matches agree and lists them; more `Tab`s step
 through them, `Shift+Tab` back. Up / Down browse the history.
 
-`:12` go to page · `:open file` · `:w` save annotations · `:saveas file` ·
-`:w file` save a copy · `:wq` · `:q` · `:q!` · `:e!` discard changes ·
+`:12` go to page · `:open file` new tab · `:e file` replace this one ·
+`:tabnew` start page · `:tabn [n]` · `:tabp` · `:w` save annotations ·
+`:saveas file` · `:w file` save a copy · `:wq` · `:q` close tab · `:q!` ·
+`:qa` quit · `:qa!` · `:e!` discard changes ·
 `:set option value` · `:source` reload config · `:config` edit it ·
 `:annotations` · `:annotated` · `:redact-matches` · `:redact` · `:info` ·
 `:help`

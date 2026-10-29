@@ -87,8 +87,8 @@ there's something unsaved.
   original bytes untouched.
 - `:saveas ~/Papers/name.pdf` saves a copy and continues there; `:w copy.pdf`
   saves a copy and stays. `Tab` completes the folder names as you type.
-- `:q` won't quit with unsaved changes; `:wq` saves and quits, `:q!` throws
-  them away. Closing the window warns you once.
+- `:q` won't close the tab with unsaved changes; `:wq` saves and closes it,
+  `:q!` throws them away. Closing the window warns you once.
 
 If the file is a temporary copy from your browser, `:w` won't save there
 (it could be deleted): use `:saveas`. See [[PDFs from the browser]].
