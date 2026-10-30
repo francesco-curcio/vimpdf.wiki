@@ -25,6 +25,17 @@ recolor_dark = "#1e1e2e"         # dark mode background
 recolor_light = "#cdd6f4"        # dark mode text
 ```
 
+## Windows
+
+```toml
+[ui]
+single_instance = false   # every file opens in its own window, not a new tab
+```
+
+The default (`true`) adds files opened while vimpdf runs as tabs of the
+window that's already open. Either way, a tab can move to a window of its
+own with `:detach` and back with `:attach` (or right-click the tab).
+
 ## Text boxes
 
 ```toml

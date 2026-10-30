@@ -77,7 +77,8 @@ completes as far as the matches agree and lists them; more `Tab`s step
 through them, `Shift+Tab` back. Up / Down browse the history.
 
 `:12` go to page · `:open file` new tab · `:e file` replace this one ·
-`:tabnew` start page · `:tabn [n]` · `:tabp` · `:w` save annotations ·
+`:tabnew` start page · `:tabn [n]` · `:tabp` · `:detach` tab to a new
+window · `:attach` tab to the main window · `:w` save annotations ·
 `:saveas file` · `:w file` save a copy · `:wq` · `:q` close tab · `:q!` ·
 `:qa` quit · `:qa!` · `:e!` discard changes ·
 `:set option value` · `:source` reload config · `:config` edit it ·
