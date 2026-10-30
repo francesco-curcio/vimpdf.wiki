@@ -28,7 +28,7 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `<Tab>` | Table of contents |
 | `<C-r>` | Dark mode (recolor) |
 | `gm` | Menus |
-| `<C-t>` | Toolbar |
+| `<C-t>` | Toolbar (zoom %, fit, page number: the zoom and page fields take a value + Enter) |
 | `<C-F>` | Fullscreen |
 | `r` | Reload the file (it also reloads by itself when the file changes) |
 | `:` | Command line |
@@ -76,7 +76,7 @@ relative to the open document's folder; `~` works). The first `Tab`
 completes as far as the matches agree and lists them; more `Tab`s step
 through them, `Shift+Tab` back. Up / Down browse the history.
 
-`:12` go to page · `:open file` new tab · `:e file` replace this one ·
+`:12` go to page · `:zoom 150` zoom to 150 % · `:open file` new tab · `:e file` replace this one ·
 `:tabnew` start page · `:tabn [n]` · `:tabp` · `:detach` tab to a new
 window · `:attach` tab to the main window · `:w` save annotations ·
 `:saveas file` · `:w file` save a copy · `:wq` · `:q` close tab · `:q!` ·

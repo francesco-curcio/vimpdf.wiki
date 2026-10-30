@@ -12,6 +12,8 @@ vimpdf paper.pdf
 - Counts work like in vim: `5j`, `3J`, `12G` (page 12).
 - `+` / `-` zoom, `=` is 100 %, `s` fits the width, `a` fits the page. Pinch
   or `Cmd`+scroll (`Ctrl`+scroll on Linux) zoom where the pointer is.
+  `:zoom 150` sets an exact zoom; so does the zoom % field in the toolbar
+  (`<C-t>`): type a percentage and Enter.
 - `<Tab>` opens the table of contents; `j`/`k` and Enter jump. Long
   titles wrap; `p` keeps it open beside the pages, `<` / `>` resize it.
 

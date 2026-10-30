@@ -4,7 +4,7 @@
   (Mission Control, media keys), and global shortcuts you've set elsewhere
   win too. That's why the menus open with `gm` rather than F10. Rebind the key
   in the config if one of yours is taken.
-- While a text box has focus (command line, comment box, toolbar page field),
+- While a text box has focus (command line, comment box, toolbar page or zoom field),
   keys go to the text box.
 - `?` shows what each key does right now, including your config.
 
