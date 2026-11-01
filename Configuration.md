@@ -1,3 +1,10 @@
+The easiest way: **Edit → Settings…** (or `:settings`). Every option has a
+control there and applies as you change it; hover a name for what it does,
+↺ puts back the default. **Save to config file** keeps your changes for next
+time (only the options you changed are written; the rest of the file and
+its comments stay as they are). **Cancel** or `Esc` undoes them. Key
+bindings aren't in the window: they're edited in the file.
+
 vimpdf reads `~/.config/vimpdf/config.toml` (on macOS and Linux). It doesn't create
 one: `:config` (or Edit → Edit config file) creates it from the documented
 example and opens it in your text editor. After editing, `:source` reloads it

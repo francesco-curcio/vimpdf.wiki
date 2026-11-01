@@ -81,7 +81,8 @@ through them, `Shift+Tab` back. Up / Down browse the history.
 window · `:attach` tab to the main window · `:w` save annotations ·
 `:saveas file` · `:w file` save a copy · `:wq` · `:q` close tab · `:q!` ·
 `:qa` quit · `:qa!` · `:e!` discard changes ·
-`:set option value` · `:source` reload config · `:config` edit it ·
+`:set option value` · `:settings` settings window · `:source` reload
+config · `:config` edit it ·
 `:annotations` · `:annotated` · `:redact-matches` · `:redact` · `:info` ·
 `:help`
 
@@ -89,6 +90,7 @@ window · `:attach` tab to the main window · `:w` save annotations ·
 
 Scroll, pinch or `Cmd`+scroll to zoom (`Ctrl`+scroll on Linux), click
 links, drag to select, double/triple-click for word/line, `Shift`+click to
-extend, `Alt`+drag to pan. Click a comment bubble, note or text box to edit
+extend, `Alt`+drag to pan. Drag the scrollbar on the right (it shows the
+page number) or click its track to jump; View → Scrollbar hides it. Click a comment bubble, note or text box to edit
 it; drag a note or text box to move it. Right-click for a menu: delete,
 copy, highlight, comment, add a note or text here, move, colour, links.
