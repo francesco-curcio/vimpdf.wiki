@@ -1,9 +1,12 @@
 The easiest way: **Edit → Settings…** (or `:settings`). Every option has a
 control there and applies as you change it; hover a name for what it does,
-↺ puts back the default. **Save to config file** keeps your changes for next
-time (only the options you changed are written; the rest of the file and
-its comments stay as they are). **Cancel** or `Esc` undoes them. Key
-bindings aren't in the window: they're edited in the file.
+↺ puts back the default, and `j` / `k`, `<C-d>` / `<C-u>`, `gg` / `G` scroll
+it. **Save to config file** keeps what the window shows for next time:
+every option that differs from the file is written, including what you
+switched with `<C-r>`, `<C-t>` or `:set` (so to start in dark mode, turn it
+on and Save). The rest of the file and its comments stay as they are.
+**Cancel** or `Esc` undoes the changes made in the window. Key bindings
+aren't in the window: they're edited in the file.
 
 vimpdf reads `~/.config/vimpdf/config.toml` (on macOS and Linux). It doesn't create
 one: `:config` (or Edit → Edit config file) creates it from the documented
