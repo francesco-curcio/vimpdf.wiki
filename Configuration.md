@@ -47,6 +47,14 @@ The default (`true`) adds files opened while vimpdf runs as tabs of the
 window that's already open. Either way, a tab can move to a window of its
 own with `:detach` and back with `:attach` (or right-click the tab).
 
+```toml
+[ui]
+restore_tabs = false      # don't reopen the last session's tabs at launch
+
+[mouse]
+link_preview = false      # no popup when the pointer rests on a link
+```
+
 ## Text boxes
 
 ```toml

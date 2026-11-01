@@ -21,6 +21,7 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `v` `V` `gv` | Select text: from the match or screen top, whole lines, from a labelled word |
 | `u` | Undo the last annotation change |
 | `X` | Mark an area for redaction |
+| `Y` | Copy an area as an image (300 dpi): draw the box, Enter |
 | `C` | Add a sticky note |
 | `T` | Add a text box (text written on the page) |
 | `D` | Delete an annotation (type its label) |
@@ -90,7 +91,8 @@ config · `:config` edit it ·
 
 Scroll, pinch or `Cmd`+scroll to zoom (`Ctrl`+scroll on Linux), click
 links, drag to select, double/triple-click for word/line, `Shift`+click to
-extend, `Alt`+drag to pan. Drag the scrollbar on the right (it shows the
+extend, `Alt`+drag to pan. Rest the pointer on an internal link to preview
+where it leads. Drag the scrollbar on the right (it shows the
 page number) or click its track to jump; View → Scrollbar hides it. Click a comment bubble, note or text box to edit
 it; drag a note or text box to move it. Right-click for a menu: delete,
 copy, highlight, comment, add a note or text here, move, colour, links.

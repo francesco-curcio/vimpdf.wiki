@@ -30,6 +30,8 @@ vimpdf paper.pdf
   ones stays put.
 - Rather have every file in its own window? See
   [Configuration](Configuration#windows).
+- Quit with tabs open and they come back at the next launch, each where you
+  left it (`ui.restore_tabs = false` turns that off).
 - Started without a file, vimpdf shows your recent files: `j`/`k` and
   Enter, or the file's number.
 
@@ -37,6 +39,8 @@ vimpdf paper.pdf
 
 - `/` searches (case-insensitive unless you type a capital); `n` / `N` go to
   the next / previous match.
+- Rest the pointer on a citation, a figure or an equation reference: a
+  popup shows where it leads, without leaving the page.
 - `f` puts a short label on every link on screen — type it to follow the link
   (a citation, a figure reference…).
 - `<C-o>` jumps back to where you were before; `<C-i>` forward again. Read a
@@ -50,6 +54,9 @@ vimpdf paper.pdf
 - `y` copies. Paragraphs come out clean: lines joined, hyphenated words
   repaired.
 - Or just drag with the mouse; double-click a word, triple-click a line.
+- `Y` copies a figure (or any area) as an image: draw the box (or adjust it
+  with `h j k l` / `H J K L`), Enter, then paste it into your slides. It's
+  300 dpi and in the original colours, even in dark mode.
 
 ## Annotating
 
