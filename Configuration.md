@@ -25,6 +25,7 @@ font_family = "JetBrains Mono"   # status bar, command line, help ("monospace" =
 font_size = 15
 menubar = false                  # gm still opens the menus
 recolor = true                   # start in dark mode
+recolor_keep_hue = false         # dark mode monochrome (default: keeps colours)
 auto_reload = false              # don't reload when the file changes
 
 [colors]

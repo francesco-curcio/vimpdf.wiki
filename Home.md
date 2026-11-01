@@ -3,7 +3,7 @@ written in Rust on top of [MuPDF](https://mupdf.com/). Everything works from
 the keyboard; the mouse works too when you want it.
 
 - Continuous scrolling with vim motions and counts (`j`, `<C-d>`, `5J`, `12G`)
-- Sharp rendering at any zoom, fit width / fit page, dark mode
+- Sharp rendering at any zoom, fit width / fit page, dark mode that keeps colours
 - Fast search, link hints (`f`) and a jump list to come back from citations
 - Select and copy text with a vim visual mode, or the mouse
 - Highlights, comments, sticky notes and text written on the page, saved

@@ -26,7 +26,7 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `D` | Delete an annotation (type its label) |
 | `<C-a>` | Annotations panel |
 | `<Tab>` | Table of contents |
-| `<C-r>` | Dark mode (recolor) |
+| `<C-r>` | Dark mode (recolor; colours keep their hue) |
 | `gm` | Menus |
 | `<C-t>` | Toolbar (zoom %, fit, page number: the zoom and page fields take a value + Enter) |
 | `<C-F>` | Fullscreen |
