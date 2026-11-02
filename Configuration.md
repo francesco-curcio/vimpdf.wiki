@@ -5,8 +5,26 @@ it. **Save to config file** keeps what the window shows for next time:
 every option that differs from the file is written, including what you
 switched with `<C-r>`, `<C-t>` or `:set` (so to start in dark mode, turn it
 on and Save). The rest of the file and its comments stay as they are.
-**Cancel** or `Esc` undoes the changes made in the window. Key bindings
-aren't in the window: they're edited in the file.
+**Cancel** or `Esc` undoes the changes made in the window. `Cmd+S`
+(`Ctrl+S` on Linux) saves.
+
+## Key bindings in the Settings window
+
+**Edit → Key bindings…** (or `:keys`, or `gt` in the Settings window)
+lists every command with its keys, for normal mode and visual mode (`v`
+switches, `/` filters).
+
+- **Add a key:** pick the command (`j` / `k`), press `a` or Enter (or click
+  `+`), press the key or keys, then Enter. If the key is already taken, the
+  page says which binding it would replace, before you confirm. Esc
+  cancels.
+- **Remove a key:** pick it with `h` / `l` and press `x`, or click it.
+- **Back to the defaults:** `r` (or ↺) for one command, **Reset all** for
+  everything.
+
+Changes work at once. Save writes them as `[keys.normal]` /
+`[keys.visual]` entries (only what differs from the defaults), and the
+rest of the file stays as it is.
 
 vimpdf reads `~/.config/vimpdf/config.toml` (on macOS and Linux). It doesn't create
 one: `:config` (or Edit → Edit config file) creates it from the documented
@@ -77,7 +95,8 @@ default_fit = "page" # "width", "page" or "none"
 
 ## Keys
 
-Bindings use vim notation. An empty value unbinds a key.
+You can also edit bindings in the file. They use vim notation, and an empty
+value unbinds a key.
 
 ```toml
 [keys.normal]

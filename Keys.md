@@ -82,7 +82,7 @@ through them, `Shift+Tab` back. Up / Down browse the history.
 window · `:attach` tab to the main window · `:w` save annotations ·
 `:saveas file` · `:w file` save a copy · `:wq` · `:q` close tab · `:q!` ·
 `:qa` quit · `:qa!` · `:e!` discard changes ·
-`:set option value` · `:settings` settings window · `:source` reload
+`:set option value` · `:settings` settings window · `:keys` key bindings · `:source` reload
 config · `:config` edit it ·
 `:annotations` · `:annotated` · `:redact-matches` · `:redact` · `:info` ·
 `:help`
