@@ -84,6 +84,7 @@ Bindings use vim notation. An empty value unbinds a key.
 "<C-n>" = "next_page"
 "<C-p>" = "prev_page"
 "x" = "scroll_down 3"
+"<C-w>" = "quit"         # Ctrl+W closes the tab (Cmd+W does on macOS)
 "q" = ""                 # don't quit on q
 
 [keys.visual]

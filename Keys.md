@@ -35,7 +35,7 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `:` | Command line |
 | `?` | Help |
 | `Esc` | Cancel / clear |
-| `q` | Close the tab (the last one quits) |
+| `q`, `Cmd+W` (macOS) | Close the tab (the last one quits) |
 | `gt` / `gT` | Next / previous tab; `3gt` = tab 3 |
 | `Cmd+1`…`Cmd+9` (Linux: `Alt+1`…) | Tab 1…9 |
 | `<C-PageDown>` / `<C-PageUp>` | Next / previous tab |

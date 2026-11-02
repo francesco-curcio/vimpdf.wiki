@@ -23,7 +23,7 @@ vimpdf paper.pdf
   a browser download, or `vimpdf other.pdf` in a terminal while vimpdf is
   running all add a tab to the window that's already open.
 - `gt` / `gT` switch (`3gt` = tab 3, or `Cmd+3`; `Alt+3` on Linux), `q`
-  closes the tab, `:qa` quits.
+  (or `Cmd+W` on macOS) closes the tab, `:qa` quits.
 - Want a document side by side with another? Right-click its tab → Move to
   new window (or `:detach`). It opens at the same page; Move to main window
   (`:attach`) puts it back. Save annotations first (`:w`): a tab with unsaved
