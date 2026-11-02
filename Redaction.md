@@ -6,7 +6,9 @@ black box. vimpdf never redacts the original: it always writes a new file.
 Marks are red boxes. They're annotations like highlights: listed in `<C-a>`,
 removable with `D` or `d`, undoable with `u`.
 
-- **Some text:** select it (`v` + motions, or the mouse) and press `x`.
+- **Some text:** select it (`v` + motions, or the mouse) and press `x`. The
+  mark fits the text tightly, smaller than the selection, so it covers
+  nothing more.
 - **Every occurrence of a word or name:** search it (`/Name`), then
   `:redact-matches`.
 - **An area** (a figure, an image, a signature): press `X`. A rectangle

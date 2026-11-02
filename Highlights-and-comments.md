@@ -10,6 +10,11 @@ and text show up in Preview, Acrobat, Okular, Zotero and other viewers too.
 
 With the mouse: right-click the selection → **Highlight** → colour.
 
+The selection shows as one solid block, like Okular's: the lines touch, and
+lines it runs through reach the edge of the column. A highlight covers the
+full height of each line, so highlighted lines join up without stripes, but
+it stays as wide as the text itself.
+
 ## Comment
 
 Select text and press `c`. A box opens: type, **Enter** saves (Shift+Enter
