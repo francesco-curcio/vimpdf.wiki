@@ -91,7 +91,9 @@ there's something unsaved.
 - `:w` saves into the PDF. It appends the changes to the file, leaving the
   original bytes untouched.
 - `:saveas ~/Papers/name.pdf` saves a copy and continues there; `:w copy.pdf`
-  saves a copy and stays. `Tab` completes the folder names as you type.
+  saves a copy and stays. `Tab` completes the folder names as you type. If
+  the folder doesn't exist yet, vimpdf asks before creating it (`y` creates
+  it and saves, any other key cancels), so a typo in the path is caught.
 - `:q` won't close the tab with unsaved changes; `:wq` saves and closes it,
   `:q!` throws them away. Closing the window warns you once.
 
