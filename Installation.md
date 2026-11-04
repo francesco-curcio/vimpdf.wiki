@@ -45,6 +45,41 @@ cd vimpdf && git pull
 scripts/bundle-macos.sh --install    # updates both the app and the terminal command
 ```
 
+### Stop macOS asking for permissions after every update
+
+If macOS asks again for access to your Desktop, Documents or Downloads folder
+each time you reinstall, sign the app with your own certificate. By default
+the install script signs it ad-hoc, which gives each build a new identity, so
+macOS treats every update as a new app.
+
+Run this once:
+
+```sh
+scripts/macos-signing-cert.sh
+```
+
+It creates a free, self-signed certificate called `vimpdf local signing` in
+your login keychain, trusted for code signing only. macOS asks for your
+password to trust it.
+
+Then reinstall:
+
+```sh
+scripts/bundle-macos.sh --install
+```
+
+The output should say `signed with: vimpdf local signing`.
+If macOS asks whether `codesign` may use the key, choose **Always Allow**.
+
+macOS asks for folder access once more, because the app has just changed
+identity. After that, updates keep the permission.
+
+This only affects the app. When you start `vimpdf` from a terminal, macOS asks
+on behalf of the terminal app instead.
+
+To undo it, delete `vimpdf local signing` in Keychain Access. The next install
+goes back to ad-hoc signing.
+
 ## Linux
 
 Tested on Arch Linux (CachyOS) with KDE Plasma, under Wayland and X11. You
