@@ -47,7 +47,10 @@ much):
 
 - notes and other annotations that quote it are removed;
 - outline titles that quote it become `[redacted]`, so the outline keeps its
-  shape.
+  shape;
+- document properties that quote it (title, author, keywords — see `:info`)
+  are blanked, along with their XMP copy, a second XML version some PDFs
+  carry.
 
 The file is rewritten from scratch, so nothing removed stays hidden inside it.
 
@@ -63,6 +66,5 @@ text. These are invisible to it and need an area mark (`X`):
 - labels inside figures (often drawn as shapes, not text),
 - text inside images, and scanned pages.
 
-The document's properties (title, author, keywords — see `:info`) are not
-changed: if they quote the marked text, vimpdf warns *Don't share it yet*.
-Form fields and attached files aren't looked at.
+Notes and properties that mention the content without quoting a mark word
+for word stay. Form fields and attached files aren't looked at.
