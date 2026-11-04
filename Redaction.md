@@ -39,13 +39,23 @@ original — `:redact other-name.pdf` picks the name. Existing files are never
 overwritten.
 
 Under every mark, vimpdf removes the text, blanks image pixels, removes
-vector drawings that are fully covered, and draws a black box. The file is
-rewritten from scratch, so nothing removed stays hidden inside it.
+vector drawings that are fully covered, and draws a black box.
+
+Then vimpdf looks for the marked text in the rest of the file, ignoring case
+and spaces (marks under three characters are skipped, as they'd match too
+much):
+
+- notes and other annotations that quote it are removed;
+- outline titles that quote it become `[redacted]`, so the outline keeps its
+  shape.
+
+The file is rewritten from scratch, so nothing removed stays hidden inside it.
 
 ## 3. Check
 
 vimpdf reads the new file back and checks that no text is left under any
-mark, then tells you the result and opens the redacted file.
+mark, then tells you the result, including what it removed, and opens the
+redacted file.
 
 **Then look through it yourself before sharing.** Search can only find real
 text. These are invisible to it and need an area mark (`X`):
@@ -54,4 +64,5 @@ text. These are invisible to it and need an area mark (`X`):
 - text inside images, and scanned pages.
 
 The document's properties (title, author, keywords — see `:info`) are not
-changed.
+changed: if they quote the marked text, vimpdf warns *Don't share it yet*.
+Form fields and attached files aren't looked at.
