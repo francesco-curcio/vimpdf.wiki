@@ -16,8 +16,7 @@ Then:
 ```sh
 git clone https://github.com/francesco-curcio/vimpdf.git
 cd vimpdf
-cargo install --path .               # puts `vimpdf` in ~/.cargo/bin
-scripts/bundle-macos.sh --install    # puts vimpdf.app in ~/Applications
+scripts/bundle-macos.sh --install    # puts vimpdf.app in ~/Applications and `vimpdf` in ~/.cargo/bin
 ```
 
 The first build compiles MuPDF and takes a few minutes.
@@ -43,8 +42,7 @@ place.
 
 ```sh
 cd vimpdf && git pull
-cargo install --path .
-scripts/bundle-macos.sh --install
+scripts/bundle-macos.sh --install    # updates both the app and the terminal command
 ```
 
 ## Linux
