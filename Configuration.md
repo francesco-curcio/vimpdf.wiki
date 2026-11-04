@@ -96,7 +96,8 @@ default_fit = "page" # "width", "page" or "none"
 ## Keys
 
 You can also edit bindings in the file. They use vim notation, and an empty
-value unbinds a key.
+value unbinds a key. Punctuation goes as the character or by name: `<D-,>`
+and `<D-Comma>` are the same key.
 
 ```toml
 [keys.normal]
