@@ -32,7 +32,9 @@ vimpdf paper.pdf
 - Rather have every file in its own window? See
   [Configuration](Configuration#windows).
 - Quit with tabs open and they come back at the next launch, each where you
-  left it (`ui.restore_tabs = false` turns that off).
+  left it (`ui.restore_tabs = false` turns that off). Only the tab on show
+  opens right away, so a long session starts quickly; the others open when
+  you first go to them.
 - Started without a file, vimpdf shows your recent files: `j`/`k` and
   Enter, or the file's number.
 
