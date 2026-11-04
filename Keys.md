@@ -16,6 +16,7 @@ a key repeats it (`5j`, `3J`, `12G`).
 | `s` `a` | Fit width / fit page |
 | `/` `n` `N` | Search, next / previous match |
 | `f` / `yf` | Follow a link / copy its address (type the label) |
+| `gp` | Preview a link in a popup: scroll keys scroll it, `<Tab>` picks a link in it, Enter follows, `Esc` closes |
 | `<C-o>` `<C-i>` | Back / forward through jumps |
 | `m`*x* / `'`*x* | Set mark *x* / go to it; `''` back to the last jump |
 | `v` `V` `gv` | Select text: from the match or screen top, whole lines, from a labelled word |
